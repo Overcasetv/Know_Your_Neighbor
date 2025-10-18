@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Know Your Neighbor | Community Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Maplewood Neighbors Hub</h1>
+        <p>Connect with your community. Know your neighbor.</p>
+    </header>
+
+    <nav>
+        <a href="user-hub.html">Community Hub</a>
+        <a href="events.html">Events Calendar</a> 
+        <a href="#" onclick="showMessages()">Messages (0)</a> 
+        <a href="login.html">Logout</a>
+    </nav>
+
+    <main>
+        <section id="sidebar">
+            <h2>Neighbor Directory</h2>
+            <div id="neighbor-list" class="neighbor-cards-container">
+                </div>
+            
+            <div id="trending-topics" class="trending-topics-container">
+                <h3>🔥 Trending Topics</h3>
+                </div>
+            </section>
+
+        <section id="main-content">
+            <h2>Community Board</h2>
+
+            <div id="help-status-input" class="card post-form">
+                <h3>Need Help or Offering Help?</h3>
+                <select id="help-type-select">
+                    <option value="none">--- Set Your Status ---</option>
+                    <option value="Offering">Offering Help</option>
+                    <option value="Needing">Need Help</option>
+                </select>
+                <input type="text" id="help-details-input" placeholder="e.g., Cat-sitter available, or need a shovel." style="margin-top: 10px;">
+                <button onclick="updateHelpStatus()">Update Status</button>
+            </div>
+            <div class="search-bar-container">
+                <input type="text" id="post-search" placeholder="Search posts by keyword..." onkeyup="filterPosts()">
+                
+                <label for="category-filter" style="margin-top: 10px; display: block;">Filter by Category:</label>
+                <select id="category-filter" onchange="filterPosts()">
+                    <option value="all">Show All Posts</option>
+                    <option value="Announcement">Announcements</option>
+                    <option value="Request">Requests</option>
+                    <option value="Alert">Alerts</option>
+                    <option value="General">General</option>
+                </select>
+            </div>
+            <div id="new-post-form" class="card post-form">
+                <h3>Share an Update</h3>
+                <select id="post-topic-select" style="width: 100%; margin-bottom: 10px; padding: 10px;">
+                    <option value="">--- Select Topic (Optional) ---</option>
+                    </select>
+                <textarea id="post-input" placeholder="What's happening in the neighborhood?" rows="3"></textarea>
+                <button onclick="submitPost()">Post Update</button>
+            </div>
+
+            <div id="community-posts" class="posts-container">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="login.html">Logout</a> | &copy; 2025 Maplewood Community. Built with neighborly love.
+    </footer>
+
+    <div id="dm-modal" class="dm-modal" style="display: none;">
+        <div class="dm-header" onclick="document.getElementById('dm-modal').style.display='none';">
+            <span id="dm-recipient-name">Direct Message</span>
+            <span>&times;</span>
+        </div>
+        <div id="dm-content" class="dm-content">
+            </div>
+        <div class="dm-input-area">
+            <input type="text" id="dm-input" placeholder="Type a message...">
+            <button onclick="mockSendMessage()">Send</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

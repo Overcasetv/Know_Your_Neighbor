@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Know Your Neighbor</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Login Page Specific Styling */
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: #f0f4f7;
+        }
+        .login-box {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 350px;
+            text-align: center;
+        }
+        .login-box h2 {
+            color: var(--primary-color);
+            margin-bottom: 25px;
+        }
+        .login-box input[type="text"],
+        .login-box input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        .login-box button {
+            width: 100%;
+            padding: 12px;
+        }
+        #login-message {
+            margin-top: 15px;
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>Neighbor Login</h2>
+        <input type="text" id="username" placeholder="Username (e.g., admin or user)">
+        <input type="password" id="password" placeholder="Password (e.g., 1234)">
+        <button onclick="handleLogin()">Login</button>
+        <p id="login-message"></p>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

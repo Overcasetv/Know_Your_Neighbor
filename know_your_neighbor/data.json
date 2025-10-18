@@ -1,0 +1,105 @@
+{
+  "communityName": "Maplewood Neighbors",
+  "topics": [
+    "Safety Alert",
+    "Lost & Found",
+    "Free Stuff",
+    "Gardening",
+    "Tech Help",
+    "Pets"
+  ],
+  "events": [
+    {
+      "id": 201,
+      "title": "HOA Quarterly Meeting",
+      "date": "2025-11-05",
+      "time": "7:00 PM",
+      "location": "Community Hall, Room 1",
+      "type": "HOA",
+      "attending": ["Sarah J.", "Emily R."]
+    },
+    {
+      "id": 202,
+      "title": "Fall Block Party",
+      "date": "2025-10-26",
+      "time": "1:00 PM",
+      "location": "Central Park Pavilion",
+      "type": "Social",
+      "attending": ["Sarah J."]
+    },
+    {
+      "id": 203,
+      "title": "Park Clean-up Day",
+      "date": "2025-11-15",
+      "time": "9:00 AM",
+      "location": "Maplewood Park Entrance",
+      "type": "Volunteer",
+      "attending": []
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Sarah J.",
+      "houseNumber": 105,
+      "interests": ["Gardening", "Baking"],
+      "status": "active",
+      "role": "user",
+      "isVerified": true,
+      "dmStatus": "Available",
+      "helpOffer": "Offering Help: Pet sitting or extra garden tomatoes."
+    },
+    {
+      "id": 2,
+      "name": "Mike K.",
+      "houseNumber": 211,
+      "interests": ["Tech Support", "Running"],
+      "status": "suspended",
+      "role": "user",
+      "isVerified": false,
+      "dmStatus": "Offline",
+      "helpOffer": "Needing Help: My computer crashed, need tech advice!"
+    },
+    {
+      "id": 3,
+      "name": "Emily R.",
+      "houseNumber": 302,
+      "interests": ["Book Club", "Dog Walking"],
+      "status": "active",
+      "role": "admin",
+      "isVerified": true,
+      "dmStatus": "Do Not Disturb",
+      "helpOffer": "Offering Help: Dog walking services available this week."
+    }
+  ],
+  "posts": [
+    {
+      "id": 101,
+      "userId": 1,
+      "timestamp": "2025-10-18T14:30:00Z",
+      "content": "Anyone have extra lemons? I'm making a pie for the block party!",
+      "category": "Request",
+      "topics": ["Free Stuff", "Gardening"]
+    },
+    {
+      "id": 102,
+      "userId": 2,
+      "timestamp": "2025-10-18T15:15:00Z",
+      "content": "Just saw a stray golden retriever near the park entrance. Hope its owner is found soon!",
+      "category": "Alert",
+      "topics": ["Lost & Found", "Pets"]
+    },
+    {
+      "id": 103,
+      "userId": 3,
+      "timestamp": "2025-10-18T16:00:00Z",
+      "content": "Reminder: Next HOA meeting is Tuesday at 7 PM in the community hall.",
+      "category": "Announcement",
+      "topics": ["Safety Alert"]
+    }
+  ],
+  "mockChat": [
+    {"senderId": 1, "recipientId": 3, "message": "Hi Emily! Do you have time to discuss the event setup this week?", "time": "2025-10-18T17:00:00Z"},
+    {"senderId": 3, "recipientId": 1, "message": "Yes, Sarah! I'm available Tuesday afternoon. Let me know.", "time": "2025-10-18T17:05:00Z"}
+  ]
+}

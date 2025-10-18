@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Know Your Neighbor</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific CSS overrides for the admin page */
+        main {
+            display: block;
+            max-width: 1000px;
+            padding-top: 50px;
+        }
+
+        #admin-panel {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .dashboard-header {
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+        }
+
+        .user-management-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        .user-management-table th, .user-management-table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .user-management-table th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9em;
+        }
+
+        .user-management-table tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        .action-button {
+            padding: 5px 10px;
+            margin-right: 5px;
+            font-size: 0.8em;
+            cursor: pointer;
+            border: none;
+            border-radius: 4px;
+            color: white;
+        }
+
+        .action-button.delete {
+            background-color: #dc3545;
+        }
+
+        .action-button.edit {
+            background-color: #ffc107;
+            color: #333;
+        }
+        
+        /* Styling for the new form inputs */
+        #add-user-form input,
+        #add-user-form select {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+            display: inline-block;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Admin Dashboard</h1>
+        <p>Manage Users and Community Content</p>
+    </header>
+
+    <main>
+        <div id="admin-panel">
+            <div class="dashboard-header">
+                <h2>User Account Management</h2>
+            </div>
+            
+            <div class="card" id="add-user-form" style="margin-bottom: 25px;">
+                <h3>🏡 Register New Homeowner</h3>
+                <input type="text" id="new-name" placeholder="Full Name (e.g., John B.)" required style="width: 48%; margin-right: 2%;">
+                <input type="number" id="new-house-number" placeholder="House Number (e.g., 401)" required style="width: 48%;">
+                
+                <input type="text" id="new-interests" placeholder="Interests (comma separated: Gardening, Tech)" required style="width: 100%;">
+                
+                <select id="new-role" required style="width: 30%; margin-right: 5%;">
+                    <option value="user">User (Neighbor)</option>
+                    <option value="admin">Admin</option>
+                </select>
+                <select id="new-status" required style="width: 30%; margin-right: 5%;">
+                    <option value="active">Active</option>
+                    <option value="suspended">Suspended</option>
+                </select>
+                <select id="new-verified" required style="width: 30%;">
+                    <option value="true">Verified (Identity Confirmed)</option>
+                    <option value="false">Unverified</option>
+                </select>
+                
+                <button onclick="addNewUser()" style="width: 100%; margin-top: 15px;">Add New Neighbor</button>
+            </div>
+            <table class="user-management-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>House #</th>
+                        <th>Role</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="user-table-body">
+                    </tbody>
+            </table>
+            
+            <p style="margin-top: 30px; text-align: center; color: #666;">
+                *Note: Actions are mocked (local changes only). A real site requires server-side processing.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <a href="login.html">Logout</a> | <a href="user-hub.html">Back to Community Hub</a>
+        | &copy; 2025 Maplewood Community Admin
+    </footer>
+
+    <script src="admin.js"></script> 
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Events | Know Your Neighbor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Maplewood Community Events</h1>
+        <p>Your calendar for all neighborhood happenings.</p>
+    </header>
+
+    <nav>
+        <a href="user-hub.html">Community Hub</a>
+        <a href="events.html">Events Calendar</a>
+        <a href="#" onclick="showMessages()">Messages (0)</a>
+        <a href="login.html">Logout</a>
+    </nav>
+
+    <main style="display: block; max-width: 900px; margin: 20px auto; padding: 0 20px;">
+        <h2>Upcoming Events</h2>
+
+        <div class="search-bar-container">
+            <label for="event-filter" style="margin-right: 15px;">Filter by Event Type:</label>
+            <select id="event-filter" onchange="filterEvents()">
+                <option value="all">All Events</option>
+                <option value="HOA">HOA Meetings</option>
+                <option value="Social">Social</option>
+                <option value="Volunteer">Volunteer</option>
+            </select>
+        </div>
+
+        <div id="events-list">
+            </div>
+    </main>
+
+    <footer>
+        <a href="login.html">Logout</a> | &copy; 2025 Maplewood Community.
+    </footer>
+
+    <script src="events.js"></script>
+    </body>
+</html>
